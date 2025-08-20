@@ -1,0 +1,15 @@
+C:\Users\Smilinno\source\repos\SmsGateway\SmsGatewayService\obj\Debug\net9.0\SmsGatewayService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Smilinno\source\repos\SmsGateway\SmsGatewayService\obj\Debug\net9.0\SmsGatewayService.AssemblyInfoInputs.cache
+C:\Users\Smilinno\source\repos\SmsGateway\SmsGatewayService\obj\Debug\net9.0\SmsGatewayService.AssemblyInfo.cs
+C:\Users\Smilinno\source\repos\SmsGateway\SmsGatewayService\obj\Debug\net9.0\SmsGatewayService.csproj.CoreCompileInputs.cache
+C:\Users\Smilinno\source\repos\SmsGateway\SmsGatewayService\obj\Debug\net9.0\SmsGatewayService.csproj.AssemblyReference.cache
+C:\Users\Smilinno\source\repos\SmsGateway\SmsGatewayService\bin\Debug\net9.0\SmsGatewayService.deps.json
+C:\Users\Smilinno\source\repos\SmsGateway\SmsGatewayService\bin\Debug\net9.0\SmsGatewayService.dll
+C:\Users\Smilinno\source\repos\SmsGateway\SmsGatewayService\bin\Debug\net9.0\SmsGatewayService.pdb
+C:\Users\Smilinno\source\repos\SmsGateway\SmsGatewayService\bin\Debug\net9.0\SmsGatewayCore.dll
+C:\Users\Smilinno\source\repos\SmsGateway\SmsGatewayService\bin\Debug\net9.0\SmsGatewayCore.pdb
+C:\Users\Smilinno\source\repos\SmsGateway\SmsGatewayService\obj\Debug\net9.0\SmsGatew.7813E093.Up2Date
+C:\Users\Smilinno\source\repos\SmsGateway\SmsGatewayService\obj\Debug\net9.0\SmsGatewayService.dll
+C:\Users\Smilinno\source\repos\SmsGateway\SmsGatewayService\obj\Debug\net9.0\refint\SmsGatewayService.dll
+C:\Users\Smilinno\source\repos\SmsGateway\SmsGatewayService\obj\Debug\net9.0\SmsGatewayService.pdb
+C:\Users\Smilinno\source\repos\SmsGateway\SmsGatewayService\obj\Debug\net9.0\ref\SmsGatewayService.dll

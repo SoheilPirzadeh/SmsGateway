@@ -1,0 +1,12 @@
+C:\Users\Smilinno\source\repos\SmsGateway\SmsGatewayCore\bin\Debug\net9.0\SmsGatewayCore.deps.json
+C:\Users\Smilinno\source\repos\SmsGateway\SmsGatewayCore\bin\Debug\net9.0\SmsGatewayCore.dll
+C:\Users\Smilinno\source\repos\SmsGateway\SmsGatewayCore\bin\Debug\net9.0\SmsGatewayCore.pdb
+C:\Users\Smilinno\source\repos\SmsGateway\SmsGatewayCore\obj\Debug\net9.0\SmsGatewayCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Smilinno\source\repos\SmsGateway\SmsGatewayCore\obj\Debug\net9.0\SmsGatewayCore.AssemblyInfoInputs.cache
+C:\Users\Smilinno\source\repos\SmsGateway\SmsGatewayCore\obj\Debug\net9.0\SmsGatewayCore.AssemblyInfo.cs
+C:\Users\Smilinno\source\repos\SmsGateway\SmsGatewayCore\obj\Debug\net9.0\SmsGatewayCore.csproj.CoreCompileInputs.cache
+C:\Users\Smilinno\source\repos\SmsGateway\SmsGatewayCore\obj\Debug\net9.0\SmsGatewayCore.dll
+C:\Users\Smilinno\source\repos\SmsGateway\SmsGatewayCore\obj\Debug\net9.0\refint\SmsGatewayCore.dll
+C:\Users\Smilinno\source\repos\SmsGateway\SmsGatewayCore\obj\Debug\net9.0\SmsGatewayCore.pdb
+C:\Users\Smilinno\source\repos\SmsGateway\SmsGatewayCore\obj\Debug\net9.0\ref\SmsGatewayCore.dll
+C:\Users\Smilinno\source\repos\SmsGateway\SmsGatewayCore\obj\Debug\net9.0\SmsGatewayCore.csproj.AssemblyReference.cache
